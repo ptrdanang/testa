@@ -1,7 +1,7 @@
 {
   "family": "lks-leantime-app",
-  "taskRoleArn": "arn:aws:iam::211125520056:role/LabRole",
-  "executionRoleArn": "arn:aws:iam::211125520056:role/LabRole",
+  "taskRoleArn": "arn:aws:iam::138342890798:role/LabRole",
+  "executionRoleArn": "arn:aws:iam::138342890798:role/LabRole",
   "networkMode": "awsvpc",
   "requiresCompatibilities": [
     "FARGATE"
@@ -12,10 +12,10 @@
     {
       "efsVolumeConfiguration": {
         "authorizationConfig": {
-          "accessPointId": "fsap-0b68611315f54b4f7",
+          "accessPointId": "fsap-0ddcc6f525985606e",
           "iam": "DISABLED"
         },
-        "fileSystemId": "fs-071bdcad21bfd1f8b",
+        "fileSystemId": "fs-016e00499f279a178",
         "rootDirectory": "/",
         "transitEncryption": "ENABLED"
       },
@@ -24,10 +24,10 @@
     {
       "efsVolumeConfiguration": {
         "authorizationConfig": {
-          "accessPointId": "fsap-09e69e9e0f93d0aa1",
+          "accessPointId": "fsap-0a7a874c428b3889e",
           "iam": "DISABLED"
         },
-        "fileSystemId": "fs-071bdcad21bfd1f8b",
+        "fileSystemId": "fs-016e00499f279a178",
         "rootDirectory": "/",
         "transitEncryption": "ENABLED"
       },
@@ -36,10 +36,10 @@
     {
       "efsVolumeConfiguration": {
         "authorizationConfig": {
-          "accessPointId": "fsap-0ac0b6ec7c798e6eb",
+          "accessPointId": "fsap-09fdb16372bc7d63b",
           "iam": "DISABLED"
         },
-        "fileSystemId": "fs-071bdcad21bfd1f8b",
+        "fileSystemId": "fs-016e00499f279a178",
         "rootDirectory": "/",
         "transitEncryption": "ENABLED"
       },
@@ -80,7 +80,7 @@
       ],
 
       "environment": [
-        { "name": "APP_URL", "value": "http://lks-oss-lb-18962027.us-east-1.elb.amazonaws.com" },
+        { "name": "APP_URL", "value": "http://lks-oss-lb-1341704458.us-east-1.elb.amazonaws.com" },
         { "name": "APP_PORT", "value": "8080" },
         { "name": "SITENAME", "value": "Leantime" },
         { "name": "DEFAULT_TIMEZONE", "value": "Asia/Jakarta" }
